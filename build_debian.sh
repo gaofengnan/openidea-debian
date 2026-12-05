@@ -90,9 +90,9 @@ build_architecture() {
         return 1
     fi
 
-    # One package for every suite, versioned <ver>-<build>~griffo: the ~ keeps
+    # One package for every suite, versioned <ver>-<build>~gaofn: the ~ keeps
     # it below a distro's own build of the same version.
-    FULL_VERSION="$openidea_VERSION-${BUILD_VERSION}~griffo_${build_arch}"
+    FULL_VERSION="$openidea_VERSION-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     if ! docker build . -t "openidea-$build_arch" \

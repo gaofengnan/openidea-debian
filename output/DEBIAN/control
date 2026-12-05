@@ -1,10 +1,10 @@
 Source: open-idea
 Section: devel
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://openidea.sh
 Package: open-idea
-Version: openidea_VERSION-BUILD_VERSION~griffo
+Version: openidea_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: OPENIDEA_DEPENDS
 Description: IntelliJ IDEA-style IDE rebuilt in Rust
